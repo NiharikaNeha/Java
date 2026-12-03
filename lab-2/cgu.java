@@ -13,6 +13,8 @@ public class cgu {
         // int avg = num1 + num2 + num3 / 3;
         // System.out.println("The output is : " + avg);
 
-        // Question - 3 Swapping @ number using Third variable
+        // Question - 3 Swapping 2 number using Third variable
+        int a = 20;
+        int b = 40;
     }
 }
