@@ -31,8 +31,8 @@ public class cgu {
         // Question - 5 Type Casting
         int myInt = 35;
         double myDouble = myInt;
-        System.out.println("Int Value = " + myDouble);
-        System.out.println("Double Value = " + myInt);
+        System.out.println("Int Value = " + myInt);
+        System.out.println("Double Value = " + myDouble);
 
     }
 }
