@@ -22,10 +22,17 @@ public class cgu {
         // System.out.println("a = " + a + ", b = " + b);
 
         // Question - 4 Find the Simple interest
-        int principal = 100;
-        int rate = 5;
-        int time = 2;
-        int result = principal * rate * time / 100;
-        System.out.println("The Output Is: " + result);
+        // int principal = 100;
+        // int rate = 5;
+        // int time = 2;
+        // int result = principal * rate * time / 100;
+        // System.out.println("The Output Is: " + result);
+
+        // Question - 5 Type Casting
+        int myInt = 35;
+        double myDouble = myInt;
+        System.out.println("Int Value = " + myDouble);
+        System.out.println("Double Value = " + myInt);
+
     }
 }
