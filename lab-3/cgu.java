@@ -39,34 +39,67 @@ public class cgu {
 
 // Write a program to initialize two 2-D array and find out the multipliction of the array.
         // Creating Of Array
-        int[][] arr3 = {
-            {1, 2},
-            {4, 5}
-        };
-        int[][] arr4 = {
-            {7, 8},
-            {10, 11}
+        // int[][] arr3 = {
+        //     {1, 2},
+        //     {4, 5}
+        // };
+        // int[][] arr4 = {
+        //     {7, 8},
+        //     {10, 11}
+        // };
+
+        // int rows = arr3.length;
+        // int cols = arr4[0].length;
+        // int common = arr3[0].length;
+        // int[][] product = new int[rows][cols];
+
+        // for (int i = 0; i < rows; i++) {
+        //     for (int j = 0; j < cols; j++) {
+        //         for (int k = 0; k < common; k++) {
+        //             product[i][j] += arr3[i][k] * arr4[k][j];
+        //         }
+        //     }
+        // }
+
+        // System.out.println("Multiplication of the two 2-D arrays:");
+        // for (int i = 0; i < rows; i++) {
+        //     for (int j = 0; j < cols; j++) {
+        //         System.out.print(product[i][j] + " ");
+        //     }
+        //     System.out.println();
+        // }
+
+// Write a program to initialize a single 2-D array and find out the Transpose of the array.
+        int[][] arr5 = {
+            {1, 2, 3},
+            {4, 5, 6}
         };
 
-        int rows = arr3.length;
-        int cols = arr4[0].length;
-        int common = arr3[0].length;
-        int[][] product = new int[rows][cols];
+        int rows = arr5.length;
+        int cols = arr5[0].length;
+        int[][] transpose = new int[cols][rows];
 
         for (int i = 0; i < rows; i++) {
             for (int j = 0; j < cols; j++) {
-                for (int k = 0; k < common; k++) {
-                    product[i][j] += arr3[i][k] * arr4[k][j];
-                }
+                transpose[j][i] = arr5[i][j];
             }
         }
 
-        System.out.println("Multiplication of the two 2-D arrays:");
+        System.out.println("Original array:");
         for (int i = 0; i < rows; i++) {
             for (int j = 0; j < cols; j++) {
-                System.out.print(product[i][j] + " ");
+                System.out.print(arr5[i][j] + " ");
             }
             System.out.println();
         }
+
+        System.out.println("Transpose of the array:");
+        for (int i = 0; i < cols; i++) {
+            for (int j = 0; j < rows; j++) {
+                System.out.print(transpose[i][j] + " ");
+            }
+            System.out.println();
+        }
+
     }
 }
