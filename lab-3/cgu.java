@@ -1,6 +1,6 @@
 public class cgu {
     public static void main(String[] args) {
-// Write a program to initialize single array and print each elements of the array.
+/* Write a program to initialize single array and print each elements of the array. */
         // int[] arr = {10, 20, 30, 40, 50};
 
         // System.out.println("Elements of the array:");
@@ -8,7 +8,7 @@ public class cgu {
         //     System.out.println(arr[i]);
         // }
 
-// Write a program to initialize two 2-D array and find out the sum of the array.
+/* Write a program to initialize two 2-D array and find out the sum of the array. */
         // Creating Of Array
         // int[][] arr1 = {
         //     {1, 2},
@@ -37,7 +37,7 @@ public class cgu {
         //     System.out.println();
         // }
 
-// Write a program to initialize two 2-D array and find out the multipliction of the array.
+/* Write a program to initialize two 2-D array and find out the multipliction of the array. */
         // Creating Of Array
         // int[][] arr3 = {
         //     {1, 2},
@@ -69,7 +69,7 @@ public class cgu {
         //     System.out.println();
         // }
 
-// Write a program to initialize a single 2-D array and find out the Transpose of the array.
+/*Write a program to initialize a single 2-D array and find out the Transpose of the array.*/
         // Creating Of an array
         // int[][] arr5 = {
         //     {1, 2, 3},
@@ -104,7 +104,8 @@ public class cgu {
         //     System.out.println();
         // }
 
-        // Create an 2-D array to store then time and value of different stocks with their respective time.
-        // Print the values at the respective timed interval.
+/* Create an 2-D array to store the time and value of different stocks with their respective time.
+ Print the values at the respective timed interval. */
+
     }
 }
