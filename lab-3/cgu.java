@@ -85,6 +85,7 @@ public class cgu {
             }
         }
 
+        // Orginal Array
         System.out.println("Original array:");
         for (int i = 0; i < rows; i++) {
             for (int j = 0; j < cols; j++) {
@@ -93,6 +94,7 @@ public class cgu {
             System.out.println();
         }
 
+        // Transpose Of An Array
         System.out.println("Transpose of the array:");
         for (int i = 0; i < cols; i++) {
             for (int j = 0; j < rows; j++) {
