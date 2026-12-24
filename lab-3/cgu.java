@@ -70,6 +70,7 @@ public class cgu {
         // }
 
 // Write a program to initialize a single 2-D array and find out the Transpose of the array.
+        // Creating Of an array
         int[][] arr5 = {
             {1, 2, 3},
             {4, 5, 6}
