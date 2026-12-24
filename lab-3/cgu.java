@@ -1,3 +1,5 @@
+import java.util.Scanner;
+
 public class cgu {
     public static void main(String[] args) {
 /* Write a program to initialize single array and print each elements of the array. */
@@ -106,6 +108,42 @@ public class cgu {
 
 /* Create an 2-D array to store the time and value of different stocks with their respective time.
  Print the values at the respective timed interval. */
+        Scanner sc = new Scanner(System.in);
 
+        // Input For Time
+        System.out.print("Enter number of time intervals: ");
+        int rows = sc.nextInt();
+
+        // Input For Stocks
+        System.out.print("Enter number of stocks: ");
+        int numStocks = sc.nextInt();
+
+        String[][] stocks = new String[rows][numStocks + 1];
+
+        for (int i = 0; i < rows; i++) {
+            System.out.print("Enter time for interval " + (i + 1) + ": ");
+            stocks[i][0] = sc.next();
+
+            for (int j = 1; j <= numStocks; j++) {
+                System.out.print("Enter value for Stock-" + j + " at " + stocks[i][0] + ": ");
+                stocks[i][j] = sc.next();
+            }
+        }
+
+        System.out.println("\nStock values at respective time intervals:");
+        System.out.print("Time\t");
+        for (int j = 1; j <= numStocks; j++) {
+            System.out.print("Stock-" + j + "\t");
+        }
+        System.out.println();
+
+        for (int i = 0; i < rows; i++) {
+            for (int j = 0; j <= numStocks; j++) {
+                System.out.print(stocks[i][j] + "\t");
+            }
+            System.out.println();
+        }
+
+        sc.close();
     }
 }
