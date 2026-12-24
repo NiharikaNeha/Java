@@ -1,4 +1,4 @@
-import java.util.Scanner;
+// import java.util.Scanner;
 
 public class cgu {
     public static void main(String[] args) {
@@ -108,47 +108,66 @@ public class cgu {
 
 /* Create an 2-D array to store the time and value of different stocks with their respective time.
  Print the values at the respective timed interval. */
-        Scanner sc = new Scanner(System.in);
+        // Scanner sc = new Scanner(System.in);
 
-        // Input For Time
-        System.out.print("Enter number of time intervals: ");
-        int rows = sc.nextInt();
+        // // Input For Time
+        // System.out.print("Enter number of time intervals: ");
+        // int rows = sc.nextInt();
 
-        // Input For Stocks
-        System.out.print("Enter number of stocks: ");
-        int numStocks = sc.nextInt();
+        // // Input For Stocks
+        // System.out.print("Enter number of stocks: ");
+        // int numStocks = sc.nextInt();
 
-        // Storing The Stock Values 
-        String[][] stocks = new String[rows][numStocks + 1];
+        // // Storing The Stock Values 
+        // String[][] stocks = new String[rows][numStocks + 1];
 
-        // Entering The No.of Time Intervals
-        for (int i = 0; i < rows; i++) {
-            System.out.print("Enter time for interval " + (i + 1) + ": ");
-            stocks[i][0] = sc.next();
+        // // Entering The No.of Time Intervals
+        // for (int i = 0; i < rows; i++) {
+        //     System.out.print("Enter time for interval " + (i + 1) + ": ");
+        //     stocks[i][0] = sc.next();
 
-        // Entering The Value Of Stocks
-            for (int j = 1; j <= numStocks; j++) {
-                System.out.print("Enter value for Stock-" + j + " at " + stocks[i][0] + ": ");
-                stocks[i][j] = sc.next();
+        // // Entering The Value Of Stocks
+        //     for (int j = 1; j <= numStocks; j++) {
+        //         System.out.print("Enter value for Stock-" + j + " at " + stocks[i][0] + ": ");
+        //         stocks[i][j] = sc.next();
+        //     }
+        // }
+
+        // // Final Output
+        // System.out.println("\nStock values at respective time intervals:");
+        // System.out.print("Time\t");
+        // for (int j = 1; j <= numStocks; j++) {
+        //     System.out.print("Stock-" + j + "\t");
+        // }
+        // System.out.println();
+
+        // // Showing The Stock Values
+        // for (int i = 0; i < rows; i++) {
+        //     for (int j = 0; j <= numStocks; j++) {
+        //         System.out.print(stocks[i][j] + "\t");
+        //     }
+        //     System.out.println();
+        // }
+
+        // sc.close();
+
+        // Count The Frequency Of Each Element In An Array And Print The Count.
+        int[] arr6 = {10, 20, 30, 50, 30, 20, 20, 50};
+        int[] newArr = new int[arr6.length];
+
+        for (int i = 0; i < arr6.length; i++) {
+            if (newArr[i] == 1) {
+                continue;
             }
-        }
 
-        // Final Output
-        System.out.println("\nStock values at respective time intervals:");
-        System.out.print("Time\t");
-        for (int j = 1; j <= numStocks; j++) {
-            System.out.print("Stock-" + j + "\t");
-        }
-        System.out.println();
-
-        // Showing The Stock Values
-        for (int i = 0; i < rows; i++) {
-            for (int j = 0; j <= numStocks; j++) {
-                System.out.print(stocks[i][j] + "\t");
+            int count = 1;
+            for (int j = i + 1; j < arr6.length; j++) {
+                if (arr6[i] == arr6[j]) {
+                    count++;
+                }
             }
-            System.out.println();
-        }
 
-        sc.close();
+            System.out.println(arr6[i] + " => " + count);
+        }    
     }
 }
