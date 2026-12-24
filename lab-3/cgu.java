@@ -118,18 +118,22 @@ public class cgu {
         System.out.print("Enter number of stocks: ");
         int numStocks = sc.nextInt();
 
+        // Storing The Stock Values 
         String[][] stocks = new String[rows][numStocks + 1];
 
+        // Entering The No.of Time Intervals
         for (int i = 0; i < rows; i++) {
             System.out.print("Enter time for interval " + (i + 1) + ": ");
             stocks[i][0] = sc.next();
 
+        // Entering The Value Of Stocks
             for (int j = 1; j <= numStocks; j++) {
                 System.out.print("Enter value for Stock-" + j + " at " + stocks[i][0] + ": ");
                 stocks[i][j] = sc.next();
             }
         }
 
+        // Final Output
         System.out.println("\nStock values at respective time intervals:");
         System.out.print("Time\t");
         for (int j = 1; j <= numStocks; j++) {
@@ -137,6 +141,7 @@ public class cgu {
         }
         System.out.println();
 
+        // Showing The Stock Values
         for (int i = 0; i < rows; i++) {
             for (int j = 0; j <= numStocks; j++) {
                 System.out.print(stocks[i][j] + "\t");
