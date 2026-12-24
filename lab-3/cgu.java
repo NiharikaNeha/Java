@@ -151,23 +151,27 @@ public class cgu {
 
         // sc.close();
 
-        // Count The Frequency Of Each Element In An Array And Print The Count.
-        int[] arr6 = {10, 20, 30, 50, 30, 20, 20, 50};
-        int[] newArr = new int[arr6.length];
+/*  Count The Frequency Of Each Element In An Array And Print The Count. */
+        // int[] arr6 = {10, 20, 30, 50, 30, 20, 20, 50};
+        // int[] newArr = new int[arr6.length];
 
-        for (int i = 0; i < arr6.length; i++) {
-            if (newArr[i] == 1) {
-                continue;
-            }
+        // for (int i = 0; i < arr6.length; i++) {
+        //     if (newArr[i] == 1) {
+        //         continue;
+        //     }
 
-            int count = 1;
-            for (int j = i + 1; j < arr6.length; j++) {
-                if (arr6[i] == arr6[j]) {
-                    count++;
-                }
-            }
+        //     int count = 1;
+        //     for (int j = i + 1; j < arr6.length; j++) {
+        //         if (arr6[i] == arr6[j]) {
+        //             count++;
+        //         }
+        //     }
 
-            System.out.println(arr6[i] + " => " + count);
-        }    
+        //     System.out.println(arr6[i] + " => " + count);
+        // }    
+
+/* Create an array to manage booking of conference room. To book the conference room provide details
+        like -  date, start time, end time, and your name. To check for the availability of same room , provide 
+        the same details, check and provide the appropriate message. */ 
     }
 }
