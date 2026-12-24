@@ -71,38 +71,40 @@ public class cgu {
 
 // Write a program to initialize a single 2-D array and find out the Transpose of the array.
         // Creating Of an array
-        int[][] arr5 = {
-            {1, 2, 3},
-            {4, 5, 6}
-        };
+        // int[][] arr5 = {
+        //     {1, 2, 3},
+        //     {4, 5, 6}
+        // };
 
-        int rows = arr5.length;
-        int cols = arr5[0].length;
-        int[][] transpose = new int[cols][rows];
+        // int rows = arr5.length;
+        // int cols = arr5[0].length;
+        // int[][] transpose = new int[cols][rows];
 
-        for (int i = 0; i < rows; i++) {
-            for (int j = 0; j < cols; j++) {
-                transpose[j][i] = arr5[i][j];
-            }
-        }
+        // for (int i = 0; i < rows; i++) {
+        //     for (int j = 0; j < cols; j++) {
+        //         transpose[j][i] = arr5[i][j];
+        //     }
+        // }
 
-        // Orginal Array
-        System.out.println("Original array:");
-        for (int i = 0; i < rows; i++) {
-            for (int j = 0; j < cols; j++) {
-                System.out.print(arr5[i][j] + " ");
-            }
-            System.out.println();
-        }
+        // // Orginal Array
+        // System.out.println("Original array:");
+        // for (int i = 0; i < rows; i++) {
+        //     for (int j = 0; j < cols; j++) {
+        //         System.out.print(arr5[i][j] + " ");
+        //     }
+        //     System.out.println();
+        // }
 
-        // Transpose Of An Array
-        System.out.println("Transpose of the array:");
-        for (int i = 0; i < cols; i++) {
-            for (int j = 0; j < rows; j++) {
-                System.out.print(transpose[i][j] + " ");
-            }
-            System.out.println();
-        }
+        // // Transpose Of An Array
+        // System.out.println("Transpose of the array:");
+        // for (int i = 0; i < cols; i++) {
+        //     for (int j = 0; j < rows; j++) {
+        //         System.out.print(transpose[i][j] + " ");
+        //     }
+        //     System.out.println();
+        // }
 
+        // Create an 2-D array to store then time and value of different stocks with their respective time.
+        // Print the values at the respective timed interval.
     }
 }
